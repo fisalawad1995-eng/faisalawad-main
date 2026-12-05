@@ -43,7 +43,6 @@ export const heroStats: HeroStat[] = [
 
 export const navLinks = [
   { href: "#about", label: "About" },
-  { href: "#simulation", label: "3D Noodles", accent: true },
   { href: "#experience", label: "Experience" },
   { href: "#skills", label: "Skills" },
   { href: "#education", label: "Education & CCNA" },

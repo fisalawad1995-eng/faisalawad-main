@@ -7,7 +7,6 @@ import { Experience } from "@/components/sections/experience";
 import { Hero } from "@/components/sections/hero";
 import { SiteFooter } from "@/components/sections/site-footer";
 import { SiteHeader } from "@/components/sections/site-header";
-import { Simulation } from "@/components/sections/simulation";
 import { Skills } from "@/components/sections/skills";
 
 export default function Home() {
@@ -26,7 +25,6 @@ export default function Home() {
         className="relative z-10 flex flex-col items-center px-4 sm:px-6 lg:px-8 w-full max-w-5xl py-12 md:py-16 space-y-24 focus:outline-none"
       >
         <Hero />
-        <Simulation />
         <About />
         <Experience />
         <Skills />

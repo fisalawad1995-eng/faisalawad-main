@@ -47,9 +47,7 @@ export function MobileNav() {
                   <a
                     href={link.href}
                     onClick={close}
-                    className={`block px-3 py-2 rounded-xl text-sm transition-colors hover:bg-white/5 ${
-                      "accent" in link && link.accent ? "text-amber-300 hover:text-amber-200" : "text-slate-200 hover:text-cyan-400"
-                    }`}
+                    className="block px-3 py-2 rounded-xl text-sm text-slate-200 hover:text-cyan-400 transition-colors hover:bg-white/5"
                   >
                     {link.label}
                   </a>

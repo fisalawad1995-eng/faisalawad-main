@@ -1,6 +1,6 @@
 # Faisal Awad Isam — Portfolio
 
-Personal portfolio for an ERP architect and telecommunications engineer, built with the Next.js App Router, TypeScript, Tailwind CSS v4 and Framer Motion, plus an interactive three.js noodle-bowl scene.
+Personal portfolio for an ERP architect and telecommunications engineer, built with the Next.js App Router, TypeScript, Tailwind CSS v4 and Framer Motion.
 
 ## Getting started
 
@@ -57,7 +57,6 @@ src/
   components/
     sections/           one component per page section (server components by default)
     header/             contact dropdown + mobile menu (client)
-    noodles/            three.js scene: recipes, scene builders, engine, React viewer, lazy loader
     background/         lazy WebGL smoke backdrop with CSS fallback
     ui/                 spotlight card, smoke shader
     seo/                JSON-LD structured data
@@ -69,12 +68,11 @@ src/
 
 ## Performance and accessibility notes
 
-- Sections render on the server; only interactive pieces (header menus, skills filter, 3D viewer, glow cards) ship JavaScript.
-- three.js is code-split and only downloaded when the 3D section approaches the viewport. Its render loop pauses when off-screen or when the tab is hidden, and phones/low-core devices get a lighter scene (no shadows, fewer segments, capped pixel ratio).
+- Sections render on the server; only interactive pieces (header menus, skills filter, glow cards) ship JavaScript.
 - The smoke shader mounts after the page is idle, renders at 30 fps, falls back to a CSS gradient without WebGL2, and pauses in background tabs.
 - Framer Motion uses `LazyMotion` with asynchronously loaded features.
-- `prefers-reduced-motion` is respected everywhere: Framer Motion skips transforms, the smoke renders a still frame, and the 3D scene starts paused without auto-rotation.
-- The 3D viewer is keyboard-operable (focus it, then use the arrow keys and `+` / `-`), and the page has a skip link, visible focus rings, and accessible tabs, switches and menus.
+- `prefers-reduced-motion` is respected everywhere: Framer Motion skips transforms and the smoke renders a still frame.
+- The page has a skip link, visible focus rings, and accessible tabs, switches and menus.
 
 ## Deployment
 

@@ -25,24 +25,11 @@ export function SiteHeader() {
         </div>
 
         <nav aria-label="Primary" className="hidden lg:flex items-center gap-3.5 text-xs text-slate-300 font-medium">
-          {navLinks.map((link) =>
-            "accent" in link && link.accent ? (
-              <a
-                key={link.href}
-                href={link.href}
-                className="hover:text-amber-400 transition-colors flex items-center gap-1.5 text-amber-300 font-medium whitespace-nowrap"
-              >
-                <span className="text-sm" aria-hidden="true">
-                  🍜
-                </span>
-                <span>{link.label}</span>
-              </a>
-            ) : (
-              <a key={link.href} href={link.href} className="hover:text-cyan-400 transition-colors whitespace-nowrap">
-                {link.label}
-              </a>
-            )
-          )}
+          {navLinks.map((link) => (
+            <a key={link.href} href={link.href} className="hover:text-cyan-400 transition-colors whitespace-nowrap">
+              {link.label}
+            </a>
+          ))}
         </nav>
 
         <div className="flex items-center gap-1.5 sm:gap-2.5">
